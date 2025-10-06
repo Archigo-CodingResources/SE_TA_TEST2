@@ -2,6 +2,9 @@ num1 = float(input("Enter first number: "))
 num2 = float(input("Enter second number: "))
 choice = input("Enter choice (+,-,*,/): ")
 
+def mul(x, y):
+    return x * y
+
 if choice == '+':
     print(f"Result: {add(num1, num2)}")
 elif choice == '-':
